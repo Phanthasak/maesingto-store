@@ -1,0 +1,12 @@
+
+{
+  "name": "ຮ້ານແມ່ສິງໂຕ - ລະບົບຈັດການສິນຄ້າ",
+  "version": "1.2.1",
+  "description": "ເວັບໄຊຈັດການສາງສິນຄ້າ ແລະ ກວດສອບລາຄາແບບມືອາຊີບ ສຳລັບຮ້ານແມ່ສິງໂຕ. ຮອງຮັບການສະແກນບາໂຄດ ແລະ ຄົ້ນຫາດ້ວຍສຽງ.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "author": "Maesingto Admin",
+  "web_ready": true
+}
